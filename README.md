@@ -1,6 +1,6 @@
 # REST API Post Stream: React 19 & TypeScript Data Explorer
 
-High-performance single-page application built with React 19, Vite, TypeScript, and Oxlint for streaming, searching, and inspecting RESTful post collections and threaded discussions.
+Single-page application built with React 19, Vite, TypeScript, and Oxlint for streaming, searching, and inspecting RESTful post collections and threaded discussions.
 
 ```mermaid
 graph TD
