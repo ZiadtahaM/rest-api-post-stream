@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { Post, Comment } from './types';
+import type { Post, Comment } from './types';
 
 const apiClient = axios.create({
   baseURL: 'https://jsonplaceholder.typicode.com',

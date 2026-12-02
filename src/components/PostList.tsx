@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { fetchPosts } from '../api';
-import { Post } from '../types';
+import type { Post } from '../types';
 import { 
   Container, 
   Typography, 
